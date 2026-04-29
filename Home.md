@@ -21,9 +21,9 @@ Este proyecto está diseñado para evolucionar en fases, garantizando que el nú
 
 | Versión | Estado | Descripción |
 | :--- | :--- | :--- |
-| **v1.0 (MVP)** | 🏗️ En Desarrollo | Lanzamiento del buscador principal con integración de Google Books y filtros básicos. |
-| **v2.0 (Gestión)** | 🚀 Planeado | Implementación del módulo de administración integral para el control y actualización del inventario físico local. |
-| **v3.0 (Social)** | 📅 Futuro | Sistema de recomendaciones personalizadas y gestión de perfiles de usuario. |
+| **v1.0** | 🏗️ En Desarrollo | Lanzamiento del buscador principal con integración de Google Books y filtros básicos. |
+| **v2.0** | 🚀 Planeado | Implementación del módulo de administración integral para el control y actualización del inventario físico local. |
+| **v3.0** | 📅 Futuro | Sistema de recomendaciones personalizadas y gestión de perfiles de usuario. |
 
 ---
 
