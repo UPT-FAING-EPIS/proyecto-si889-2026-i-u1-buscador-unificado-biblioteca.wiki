@@ -1,6 +1,6 @@
 # Bienvenido a la Wiki de NexusLib 📚
 
-**NexusLib** es un buscador unificado diseñado para la biblioteca de la Universidad Privada de Tacna (UPT). Este sistema permite a los estudiantes centralizar la búsqueda de material bibliográfico en una sola plataforma eficiente y moderna.
+**NexusLib** es un buscador unificado diseñado para centralizar la consulta de recursos bibliográficos físicos y virtuales. Este sistema permite a los usuarios gestionar y explorar material académico en una sola plataforma eficiente, moderna y de fácil acceso.
 
 ---
 
